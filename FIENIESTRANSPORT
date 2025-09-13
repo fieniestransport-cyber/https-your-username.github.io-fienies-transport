@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fienies Transport - Beer & Beverage Logistics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-yellow-600 text-white">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">Fienies Transport</h1>
+      <nav class="space-x-4">
+        <a href="#about" class="hover:text-gray-200">About</a>
+        <a href="#services" class="hover:text-gray-200">Services</a>
+        <a href="#contact" class="hover:text-gray-200">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-yellow-100 text-center py-20">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Beer & Beverage Transport</h2>
+    <p class="mt-4 text-lg text-gray-700">Safe • Reliable • On Time</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-12 max-w-4xl mx-auto px-6 text-center">
+    <h3 class="text-2xl font-bold mb-4">About Us</h3>
+    <p class="text-gray-600 leading-relaxed">
+      <strong>Fienies Transport</strong> specializes in the safe and efficient transport of beer and beverages across South Africa.  
+      Our professional team and modern fleet ensure timely deliveries that keep businesses moving.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-12 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-bold mb-8">Our Services</h3>
+      <ul class="space-y-4 text-gray-700">
+        <li>✔ Nationwide Beer & Beverage Transport</li>
+        <li>✔ Cold Storage Ready Fleet</li>
+        <li>✔ On-Time Reliable Delivery</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-12 max-w-4xl mx-auto px-6 text-center">
+    <h3 class="text-2xl font-bold mb-6">Contact Us</h3>
+    <p class="mb-2"><strong>Phone:</strong> +27 82 123 4567</p>
+    <p class="mb-2"><strong>Email:</strong> info@fieniestransport.co.za</p>
+    <p class="mb-4"><strong>Address:</strong> Cape Town, South Africa</p>
+    <a href="mailto:info@fieniestransport.co.za" 
+       class="inline-block bg-yellow-600 text-white px-5 py-2 rounded-md hover:bg-yellow-500">
+       Send Email
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-4 text-center">
+    <p>&copy; 2025 Fienies Transport. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
